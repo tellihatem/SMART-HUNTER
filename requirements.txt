@@ -1,7 +1,7 @@
 beautifulsoup4
 colorama
 fuzzywuzzy
-httpx
+httpx[http2]
 joblib
 lxml
 mitmproxy
